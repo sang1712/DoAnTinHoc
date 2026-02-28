@@ -1,0 +1,95 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Do an Tin Hoc\\QLDiemSinhVien\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76C36057-8414-4405-847A-16E596F0F7E7}|DTO\\DTO.csproj|d:\\do an tin hoc\\qldiemsinhvien\\dto\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76C36057-8414-4405-847A-16E596F0F7E7}|DTO\\DTO.csproj|solutionrelative:dto\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76C36057-8414-4405-847A-16E596F0F7E7}|DTO\\DTO.csproj|d:\\do an tin hoc\\qldiemsinhvien\\dto\\monhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76C36057-8414-4405-847A-16E596F0F7E7}|DTO\\DTO.csproj|solutionrelative:dto\\monhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76C36057-8414-4405-847A-16E596F0F7E7}|DTO\\DTO.csproj|d:\\do an tin hoc\\qldiemsinhvien\\dto\\diem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76C36057-8414-4405-847A-16E596F0F7E7}|DTO\\DTO.csproj|solutionrelative:dto\\diem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3142A85-1119-4A7D-AD8E-B1134DCCBC85}|QLDiemSinhVien\\GUI-QLDiemSinhVien.csproj|d:\\do an tin hoc\\qldiemsinhvien\\qldiemsinhvien\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B3142A85-1119-4A7D-AD8E-B1134DCCBC85}|QLDiemSinhVien\\GUI-QLDiemSinhVien.csproj|solutionrelative:qldiemsinhvien\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Do an Tin Hoc\\QLDiemSinhVien\\QLDiemSinhVien\\Form1.cs",
+              "RelativeDocumentMoniker": "QLDiemSinhVien\\Form1.cs",
+              "ToolTip": "D:\\Do an Tin Hoc\\QLDiemSinhVien\\QLDiemSinhVien\\Form1.cs [Design]",
+              "RelativeToolTip": "QLDiemSinhVien\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T07:07:12.859Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Diem.cs",
+              "DocumentMoniker": "D:\\Do an Tin Hoc\\QLDiemSinhVien\\DTO\\Diem.cs",
+              "RelativeDocumentMoniker": "DTO\\Diem.cs",
+              "ToolTip": "D:\\Do an Tin Hoc\\QLDiemSinhVien\\DTO\\Diem.cs",
+              "RelativeToolTip": "DTO\\Diem.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAowCwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T06:57:38.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MonHoc.cs",
+              "DocumentMoniker": "D:\\Do an Tin Hoc\\QLDiemSinhVien\\DTO\\MonHoc.cs",
+              "RelativeDocumentMoniker": "DTO\\MonHoc.cs",
+              "ToolTip": "D:\\Do an Tin Hoc\\QLDiemSinhVien\\DTO\\MonHoc.cs",
+              "RelativeToolTip": "DTO\\MonHoc.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T06:57:29.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SinhVien.cs",
+              "DocumentMoniker": "D:\\Do an Tin Hoc\\QLDiemSinhVien\\DTO\\SinhVien.cs",
+              "RelativeDocumentMoniker": "DTO\\SinhVien.cs",
+              "ToolTip": "D:\\Do an Tin Hoc\\QLDiemSinhVien\\DTO\\SinhVien.cs",
+              "RelativeToolTip": "DTO\\SinhVien.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T06:57:15.03Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

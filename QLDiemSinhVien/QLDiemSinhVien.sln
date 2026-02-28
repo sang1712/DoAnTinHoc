@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GUI-QLDiemSinhVien", "QLDiemSinhVien\GUI-QLDiemSinhVien.csproj", "{B3142A85-1119-4A7D-AD8E-B1134DCCBC85}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DTO", "DTO\DTO.csproj", "{76C36057-8414-4405-847A-16E596F0F7E7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAO", "DAO\DAO.csproj", "{0E110AC5-8FA7-43C8-B519-CAD4F2CD2DD4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B3142A85-1119-4A7D-AD8E-B1134DCCBC85}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3142A85-1119-4A7D-AD8E-B1134DCCBC85}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3142A85-1119-4A7D-AD8E-B1134DCCBC85}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3142A85-1119-4A7D-AD8E-B1134DCCBC85}.Release|Any CPU.Build.0 = Release|Any CPU
+		{76C36057-8414-4405-847A-16E596F0F7E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76C36057-8414-4405-847A-16E596F0F7E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76C36057-8414-4405-847A-16E596F0F7E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76C36057-8414-4405-847A-16E596F0F7E7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E110AC5-8FA7-43C8-B519-CAD4F2CD2DD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E110AC5-8FA7-43C8-B519-CAD4F2CD2DD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E110AC5-8FA7-43C8-B519-CAD4F2CD2DD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E110AC5-8FA7-43C8-B519-CAD4F2CD2DD4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C37B8DF5-EDF5-4B6D-A36B-5D5594458541}
+	EndGlobalSection
+EndGlobal

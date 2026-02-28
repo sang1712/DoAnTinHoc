@@ -1,0 +1,95 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Do an Tin Hoc\\QLSinhVien\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7AD3BFF4-84ED-405A-BD71-C512073FF267}|QLSinhVien\\QLSinhVien.csproj|D:\\Do an Tin Hoc\\QLSinhVien\\qlsinhvien\\diemso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AD3BFF4-84ED-405A-BD71-C512073FF267}|QLSinhVien\\QLSinhVien.csproj|solutionrelative:qlsinhvien\\diemso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AD3BFF4-84ED-405A-BD71-C512073FF267}|QLSinhVien\\QLSinhVien.csproj|D:\\Do an Tin Hoc\\QLSinhVien\\qlsinhvien\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AD3BFF4-84ED-405A-BD71-C512073FF267}|QLSinhVien\\QLSinhVien.csproj|solutionrelative:qlsinhvien\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AD3BFF4-84ED-405A-BD71-C512073FF267}|QLSinhVien\\QLSinhVien.csproj|D:\\Do an Tin Hoc\\QLSinhVien\\qlsinhvien\\monhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AD3BFF4-84ED-405A-BD71-C512073FF267}|QLSinhVien\\QLSinhVien.csproj|solutionrelative:qlsinhvien\\monhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AD3BFF4-84ED-405A-BD71-C512073FF267}|QLSinhVien\\QLSinhVien.csproj|d:\\do an tin hoc\\qlsinhvien\\qlsinhvien\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7AD3BFF4-84ED-405A-BD71-C512073FF267}|QLSinhVien\\QLSinhVien.csproj|solutionrelative:qlsinhvien\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DiemSo.cs",
+              "DocumentMoniker": "D:\\Do an Tin Hoc\\QLSinhVien\\QLSinhVien\\DiemSo.cs",
+              "RelativeDocumentMoniker": "QLSinhVien\\DiemSo.cs",
+              "ToolTip": "D:\\Do an Tin Hoc\\QLSinhVien\\QLSinhVien\\DiemSo.cs",
+              "RelativeToolTip": "QLSinhVien\\DiemSo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T06:20:04.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SinhVien.cs",
+              "DocumentMoniker": "D:\\Do an Tin Hoc\\QLSinhVien\\QLSinhVien\\SinhVien.cs",
+              "RelativeDocumentMoniker": "QLSinhVien\\SinhVien.cs",
+              "ToolTip": "D:\\Do an Tin Hoc\\QLSinhVien\\QLSinhVien\\SinhVien.cs",
+              "RelativeToolTip": "QLSinhVien\\SinhVien.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T05:58:37.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MonHoc.cs",
+              "DocumentMoniker": "D:\\Do an Tin Hoc\\QLSinhVien\\QLSinhVien\\MonHoc.cs",
+              "RelativeDocumentMoniker": "QLSinhVien\\MonHoc.cs",
+              "ToolTip": "D:\\Do an Tin Hoc\\QLSinhVien\\QLSinhVien\\MonHoc.cs",
+              "RelativeToolTip": "QLSinhVien\\MonHoc.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T05:58:33.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Do an Tin Hoc\\QLSinhVien\\QLSinhVien\\Form1.cs",
+              "RelativeDocumentMoniker": "QLSinhVien\\Form1.cs",
+              "ToolTip": "D:\\Do an Tin Hoc\\QLSinhVien\\QLSinhVien\\Form1.cs [Design]",
+              "RelativeToolTip": "QLSinhVien\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T05:58:30.496Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
